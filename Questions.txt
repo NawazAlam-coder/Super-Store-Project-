@@ -20,12 +20,3 @@ On Average how long does it take the orders to reach our clients? Based on each 
 
 
 
-
-Title :“Superstore Sales Dashboard”
-KPI Cards (4)
---------------
-Charts Row 1: Segment | Categories vs Profit
-Charts Row 2: Top Customers | State Sales
-Charts Row 3: Shipping Time Chart
---------------
-Slicers
